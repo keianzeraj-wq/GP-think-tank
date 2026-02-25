@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GP Think Tank</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+/* GENERAL */
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+font-family: "Segoe UI", Arial, sans-serif;
+background-color: #f8fafc;
+color: #1f2937;
+}
+
+/* SITE TITLE */
+.site-title {
+background-color: #eaeaea;
+padding: 50px 60px 30px 60px;
+}
+
+.site-title h1 {
+margin: 0;
+font-size: 42px;
+font-weight: 700;
+color: #0f172a;
+}
+
+.tagline {
+font-size: 16px;
+color: #475569;
+margin-top: 8px;
+}
+
+/* NAVBAR */
+.navbar {
+background-color: white;
+padding: 18px 0;
+text-align: center;
+border-bottom: 1px solid #d1d5db;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.navbar a {
+text-decoration: none;
+color: #1f2937;
+font-size: 18px;
+margin: 0 35px;
+padding-bottom: 6px;
+transition: 0.3s ease;
+}
+
+.navbar a:hover {
+color: #2563eb;
+}
+
+.navbar a.active {
+color: #2563eb;
+border-bottom: 3px solid #2563eb;
+}
+
+/* SECTIONS */
+section {
+padding: 70px 60px;
+max-width: 1000px;
+margin: auto;
+}
+
+h2 {
+color: #0f172a;
+margin-bottom: 10px;
+}
+
+.card {
+background: white;
+padding: 30px;
+margin-top: 20px;
+border-radius: 12px;
+box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* FORM */
+form label {
+font-weight: 500;
+}
+
+input[type=radio], select {
+margin-top: 8px;
+margin-bottom: 15px;
+}
+
+select {
+padding: 8px;
+border-radius: 6px;
+border: 1px solid #cbd5e1;
+}
+
+button {
+background-color: #2563eb;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+transition: 0.3s ease;
+}
+
+button:hover {
+background-color: #1e40af;
+}
+
+/* FOOTER */
+footer {
+text-align: center;
+padding: 20px;
+background-color: #0f172a;
+color: white;
+margin-top: 40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SITE TITLE -->
+<div class="site-title">
+<h1>GP Think Tank</h1>
+<div class="tagline">
+Exploring the Digital Divide and Student Inequality in Malaysia
+</div>
+</div>
+
+<!-- NAVIGATION -->
+<div class="navbar">
+<a href="#about" class="active">About Us</a>
+<a href="#interviews">Interviews</a>
+<a href="#survey">Survey</a>
+<a href="#timeline">Project Timeline</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<div class="card">
+<p>
+This project investigates to what extent lack of internet access increases
+inequality among Malaysian students. We explore how limited connectivity,
+shared devices, and poor infrastructure affect academic performance,
+digital literacy, and long-term opportunities.
+</p>
+</div>
+</section>
+
+<!-- INTERVIEWS -->
+<section id="interviews">
+<h2>Interviews</h2>
+<div class="card">
+<p><strong>Student A (Urban Area):</strong> Has stable high-speed WiFi and a personal laptop. Able to attend online tuition and submit assignments easily.</p>
+
+<p><strong>Student B (Rural Area):</strong> Shares one device with siblings and experiences unstable connection. Struggles to attend live classes consistently.</p>
+</div>
+</section>
+
+<!-- SURVEY -->
+<section id="survey">
+<h2>Survey</h2>
+<div class="card">
+<form>
+<label>Do you have reliable internet access at home?</label><br>
+
+<input type="radio" name="internet" value="yes"> Yes<br>
+<input type="radio" name="internet" value="no"> No<br><br>
+
+<label>How often do you use the internet for schoolwork?</label><br>
+
+<select name="usage">
+<option value="daily">Daily</option>
+<option value="weekly">Weekly</option>
+<option value="rarely">Rarely</option>
+</select><br><br>
+
+<button type="submit">Submit</button>
+</form>
+</div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+<h2>Project Timeline</h2>
+<div class="card">
+<ul>
+<li>Week 1 – Research on the digital divide in Malaysia</li>
+<li>Week 2 – Conduct interviews and distribute surveys</li>
+<li>Week 3 – Analyse collected data</li>
+<li>Week 4 – Prepare final report and presentation</li>
+</ul>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 GP Think Tank | Digital World Project
+</footer>
+
+</body>
+</html>
